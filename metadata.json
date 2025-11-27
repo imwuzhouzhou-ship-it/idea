@@ -1,0 +1,7 @@
+{
+  "name": "PoetPal AI",
+  "description": "An AI-powered poetry coaching companion for kids, featuring interactive story modes, relay battles, and stage performance grading.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
